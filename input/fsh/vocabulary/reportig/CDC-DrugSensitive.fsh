@@ -1,10 +1,10 @@
 CodeSystem: CDCDrugSensitive
 Id: cdc-drug-sensitive
 Title: "CDC-TB檢驗通報-藥敏"
-Description: "臺灣衛生福利部疾病管制署「藥敏」代碼，代碼出版日期：2026-03-31；資料所屬單位：臺灣衛生福利部疾病管制署。"
+Description: "臺灣衛生福利部疾病管制署「藥敏」代碼，代碼出版日期：2026-11-30；資料所屬單位：臺灣衛生福利部疾病管制署。"
 * ^caseSensitive = true
 * ^content = #complete
-* ^date = "2026-03-31"
+* ^date = "2026-11-30"
 * ^version = "0.1.0"
 * ^experimental = false
 * #F01 "一線藥敏-高濃度Isoniazid"
@@ -38,7 +38,7 @@ ValueSet: CDCDrugSensitive1
 Id: cdc-drug-sensitive-1
 Title: "CDC-TB檢驗通報-一線藥敏值集"
 Description: "CDC-TB檢驗通報-一線藥敏值集"
-* ^date = "2026-03-31"
+* ^date = "2026-11-30"
 * ^version = "0.1.0"
 * ^experimental = false
 * CDCDrugSensitive#F01 "一線藥敏-高濃度Isoniazid"
@@ -55,7 +55,7 @@ ValueSet: CDCDrugSensitive2
 Id: cdc-drug-sensitive-2
 Title: "CDC-TB檢驗通報-二線藥敏值集"
 Description: "CDC-TB檢驗通報-二線藥敏值集"
-* ^date = "2026-03-31"
+* ^date = "2026-11-30"
 * ^version = "0.1.0"
 * ^experimental = false
 * CDCDrugSensitive#S01 "二線藥敏-高濃度Kanamycin"
@@ -80,10 +80,10 @@ Description: "CDC-TB檢驗通報-二線藥敏值集"
 CodeSystem: CDCDrugSensitiveResult
 Id: cdc-drug-sensitive-result
 Title: "CDC-TB檢驗通報-藥敏檢測結果"
-Description: "臺灣衛生福利部疾病管制署「藥敏檢測結果」代碼，代碼出版日期：2026-03-31；資料所屬單位：臺灣衛生福利部疾病管制署。"
+Description: "臺灣衛生福利部疾病管制署「藥敏檢測結果」代碼，代碼出版日期：2026-11-30；資料所屬單位：臺灣衛生福利部疾病管制署。"
 * ^caseSensitive = true
 * ^content = #complete
-* ^date = "2026-03-31"
+* ^date = "2026-11-30"
 * ^version = "0.1.0"
 * ^experimental = false
 * #R "抗藥"
@@ -96,7 +96,7 @@ ValueSet: CDCDrugSensitiveResult
 Id: cdc-drug-sensitive-result
 Title: "CDC-TB檢驗通報-藥敏檢測結果值集"
 Description: "CDC-TB檢驗通報-藥敏檢測結果值集"
-* ^date = "2026-03-31"
+* ^date = "2026-11-30"
 * ^version = "0.1.0"
 * ^experimental = false
 * include codes from system CDCDrugSensitiveResult
@@ -104,10 +104,10 @@ Description: "CDC-TB檢驗通報-藥敏檢測結果值集"
 CodeSystem: CDCGenotypeMoleculeChecktool
 Id: cdc-genotype-molecule-checktool
 Title: "CDC-TB檢驗通報-一線藥物分子檢測工具"
-Description: "臺灣衛生福利部疾病管制署「一線藥物分子檢測工具」代碼，代碼出版日期：2026-03-31；資料所屬單位：臺灣衛生福利部疾病管制署。"
+Description: "臺灣衛生福利部疾病管制署「一線藥物分子檢測工具」代碼，代碼出版日期：2026-11-30；資料所屬單位：臺灣衛生福利部疾病管制署。"
 * ^caseSensitive = true
 * ^content = #complete
-* ^date = "2026-03-31"
+* ^date = "2026-11-30"
 * ^version = "0.1.0"
 * ^experimental = false
 * #1 "Abbott RealTime MTB RIF/INH"
@@ -121,7 +121,7 @@ ValueSet: CDCGenotypeMoleculeChecktool
 Id: cdc-genotype-molecule-checktool
 Title: "CDC-TB檢驗通報-一線藥物分子檢測工具值集"
 Description: "CDC-TB檢驗通報-一線藥物分子檢測工具值集"
-* ^date = "2026-03-31"
+* ^date = "2026-11-30"
 * ^version = "0.1.0"
 * ^experimental = false
 * include codes from system CDCGenotypeMoleculeChecktool
@@ -129,10 +129,10 @@ Description: "CDC-TB檢驗通報-一線藥物分子檢測工具值集"
 CodeSystem: CDCMoleculexMoleculeChecktool
 Id: cdc-moleculex-molecule-checktool
 Title: "CDC-TB檢驗通報-二線藥物分子檢測工具"
-Description: "臺灣衛生福利部疾病管制署「二線藥物分子檢測工具」代碼，代碼出版日期：2026-03-31；資料所屬單位：臺灣衛生福利部疾病管制署。"
+Description: "臺灣衛生福利部疾病管制署「二線藥物分子檢測工具」代碼，代碼出版日期：2026-11-30；資料所屬單位：臺灣衛生福利部疾病管制署。"
 * ^caseSensitive = true
 * ^content = #complete
-* ^date = "2026-03-31"
+* ^date = "2026-11-30"
 * ^version = "0.1.0"
 * ^experimental = false
 * #1 "Genotype MTBDRsl"
@@ -142,7 +142,7 @@ ValueSet: CDCMoleculexMoleculeChecktool
 Id: cdc-moleculex-molecule-checktool
 Title: "CDC-TB檢驗通報-二線藥物分子檢測工具值集"
 Description: "CDC-TB檢驗通報-二線藥物分子檢測工具值集"
-* ^date = "2026-03-31"
+* ^date = "2026-11-30"
 * ^version = "0.1.0"
 * ^experimental = false
 * include codes from system CDCMoleculexMoleculeChecktool

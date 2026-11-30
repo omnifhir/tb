@@ -31,7 +31,7 @@ Description:    "此一線藥敏-Observation Drug Sensitive 1 Profile說明本IG
     TWLaboratoryCategory 0..1
 * code.coding[CDC].code = #sensitive1
 * code.coding[CDC] from CDCReportType
-* code.coding[CDC].system = "https://tb.cdc.gov.tw/tb/CodeSystem/cdc-report-type"
+* code.coding[CDC].system = "https://tbfhir.cdc.gov.tw/tb/CodeSystem/cdc-report-type"
 * code.coding[CDC].system 1..1 MS
 * code.coding[CDC].code 1..1 MS
 * code.coding[CDC] ^short = "CDC內部代碼"
@@ -72,7 +72,7 @@ Description:    "此一線藥敏-Observation Drug Sensitive 1 Profile說明本IG
 * component[f01].code.coding[CDC].system 1..1
 * component[f01].code.coding[CDC] from CDCDrugSensitive1
 * component[f01].code.coding[CDC].code = #F01
-* component[f01].code.coding[CDC].system = "https://tb.cdc.gov.tw/tb/CodeSystem/cdc-drug-sensitive"
+* component[f01].code.coding[CDC].system = "https://tbfhir.cdc.gov.tw/tb/CodeSystem/cdc-drug-sensitive"
 * component[f01].code.coding[CDC] ^short = "CDC內部代碼"
 * component[f01].code.coding[LOINCObservationCode] from LOINCObservationCode (extensible)
 * component[f01].code.coding[LOINCObservationCode].system = "http://loinc.org"
@@ -100,7 +100,7 @@ Description:    "此一線藥敏-Observation Drug Sensitive 1 Profile說明本IG
 * component[f02].code.coding[CDC].system 1..1
 * component[f02].code.coding[CDC] from CDCDrugSensitive1
 * component[f02].code.coding[CDC].code = #F02
-* component[f02].code.coding[CDC].system = "https://tb.cdc.gov.tw/tb/CodeSystem/cdc-drug-sensitive"
+* component[f02].code.coding[CDC].system = "https://tbfhir.cdc.gov.tw/tb/CodeSystem/cdc-drug-sensitive"
 * component[f02].code.coding[CDC] ^short = "CDC內部代碼"
 * component[f02].code.coding[LOINCObservationCode] from LOINCObservationCode (extensible)
 * component[f02].code.coding[LOINCObservationCode].system = "http://loinc.org"
@@ -128,7 +128,7 @@ Description:    "此一線藥敏-Observation Drug Sensitive 1 Profile說明本IG
 * component[f03].code.coding[CDC].system 1..1
 * component[f03].code.coding[CDC] from CDCDrugSensitive1
 * component[f03].code.coding[CDC].code = #F03
-* component[f03].code.coding[CDC].system = "https://tb.cdc.gov.tw/tb/CodeSystem/cdc-drug-sensitive"
+* component[f03].code.coding[CDC].system = "https://tbfhir.cdc.gov.tw/tb/CodeSystem/cdc-drug-sensitive"
 * component[f03].code.coding[CDC] ^short = "CDC內部代碼"
 * component[f03].code.coding[LOINCObservationCode] from LOINCObservationCode (extensible)
 * component[f03].code.coding[LOINCObservationCode].system = "http://loinc.org"
@@ -156,7 +156,7 @@ Description:    "此一線藥敏-Observation Drug Sensitive 1 Profile說明本IG
 * component[f04].code.coding[CDC].system 1..1
 * component[f04].code.coding[CDC] from CDCDrugSensitive1
 * component[f04].code.coding[CDC].code = #F04
-* component[f04].code.coding[CDC].system = "https://tb.cdc.gov.tw/tb/CodeSystem/cdc-drug-sensitive"
+* component[f04].code.coding[CDC].system = "https://tbfhir.cdc.gov.tw/tb/CodeSystem/cdc-drug-sensitive"
 * component[f04].code.coding[CDC] ^short = "CDC內部代碼"
 * component[f04].code.coding[LOINCObservationCode] from LOINCObservationCode (extensible)
 * component[f04].code.coding[LOINCObservationCode].system = "http://loinc.org"
@@ -184,7 +184,7 @@ Description:    "此一線藥敏-Observation Drug Sensitive 1 Profile說明本IG
 * component[f05].code.coding[CDC].system 1..1
 * component[f05].code.coding[CDC] from CDCDrugSensitive1
 * component[f05].code.coding[CDC].code = #F05
-* component[f05].code.coding[CDC].system = "https://tb.cdc.gov.tw/tb/CodeSystem/cdc-drug-sensitive"
+* component[f05].code.coding[CDC].system = "https://tbfhir.cdc.gov.tw/tb/CodeSystem/cdc-drug-sensitive"
 * component[f05].code.coding[CDC] ^short = "CDC內部代碼"
 * component[f05].code.coding[LOINCObservationCode] from LOINCObservationCode (extensible)
 * component[f05].code.coding[LOINCObservationCode].system = "http://loinc.org"
@@ -212,7 +212,7 @@ Description:    "此一線藥敏-Observation Drug Sensitive 1 Profile說明本IG
 * component[f06].code.coding[CDC].system 1..1
 * component[f06].code.coding[CDC] from CDCDrugSensitive1
 * component[f06].code.coding[CDC].code = #F06
-* component[f06].code.coding[CDC].system = "https://tb.cdc.gov.tw/tb/CodeSystem/cdc-drug-sensitive"
+* component[f06].code.coding[CDC].system = "https://tbfhir.cdc.gov.tw/tb/CodeSystem/cdc-drug-sensitive"
 * component[f06].code.coding[CDC] ^short = "CDC內部代碼"
 * component[f06].code.coding[LOINCObservationCode] from LOINCObservationCode (extensible)
 * component[f06].code.coding[LOINCObservationCode].system = "http://loinc.org"
@@ -240,7 +240,7 @@ Description:    "此一線藥敏-Observation Drug Sensitive 1 Profile說明本IG
 * component[f07].code.coding[CDC].system 1..1
 * component[f07].code.coding[CDC] from CDCDrugSensitive1
 * component[f07].code.coding[CDC].code = #F07
-* component[f07].code.coding[CDC].system = "https://tb.cdc.gov.tw/tb/CodeSystem/cdc-drug-sensitive"
+* component[f07].code.coding[CDC].system = "https://tbfhir.cdc.gov.tw/tb/CodeSystem/cdc-drug-sensitive"
 * component[f07].code.coding[CDC] ^short = "CDC內部代碼"
 * component[f07].code.coding[LOINCObservationCode] from LOINCObservationCode (extensible)
 * component[f07].code.coding[LOINCObservationCode].system = "http://loinc.org"
@@ -268,7 +268,7 @@ Description:    "此一線藥敏-Observation Drug Sensitive 1 Profile說明本IG
 * component[f08].code.coding[CDC].system 1..1
 * component[f08].code.coding[CDC] from CDCDrugSensitive1
 * component[f08].code.coding[CDC].code = #F08
-* component[f08].code.coding[CDC].system = "https://tb.cdc.gov.tw/tb/CodeSystem/cdc-drug-sensitive"
+* component[f08].code.coding[CDC].system = "https://tbfhir.cdc.gov.tw/tb/CodeSystem/cdc-drug-sensitive"
 * component[f08].code.coding[CDC] ^short = "CDC內部代碼"
 * component[f08].code.coding[LOINCObservationCode] from LOINCObservationCode (extensible)
 * component[f08].code.coding[LOINCObservationCode].system = "http://loinc.org"
@@ -296,7 +296,7 @@ Description:    "此一線藥敏-Observation Drug Sensitive 1 Profile說明本IG
 * component[other].code.coding[CDC].system 1..1
 * component[other].code.coding[CDC] from CDCDrugSensitive1
 * component[other].code.coding[CDC].code = #other
-* component[other].code.coding[CDC].system = "https://tb.cdc.gov.tw/tb/CodeSystem/cdc-drug-sensitive"
+* component[other].code.coding[CDC].system = "https://tbfhir.cdc.gov.tw/tb/CodeSystem/cdc-drug-sensitive"
 * component[other].code.text ^short = "其他藥敏名稱"
 * component[other].code.coding[CDC] ^short = "CDC內部代碼"
 * component[other].code.coding[LOINCObservationCode] from LOINCObservationCode (extensible)

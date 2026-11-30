@@ -6,7 +6,7 @@ Description:    "此用藥通報-Bundle TB Drug Profile說明本IG如何進一�
 * ^version = "0.1.0"
 * meta 1..1
 * meta.profile 1..1
-* meta.profile = "https://tb.cdc.gov.tw/tb/StructureDefinition/Bundle-tb-drug"
+* meta.profile = "https://tbfhir.cdc.gov.tw/tb/StructureDefinition/Bundle-tb-drug"
 * type = #message
 
 * entry 8..* MS

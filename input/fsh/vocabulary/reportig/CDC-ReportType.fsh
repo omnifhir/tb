@@ -1,10 +1,10 @@
 CodeSystem: CDCReportType
 Id: cdc-report-type
 Title: "CDC-TB檢驗通報-報告類型"
-Description: "臺灣衛生福利部疾病管制署「報告類型」代碼，代碼出版日期：2026-03-31；資料所屬單位：臺灣衛生福利部疾病管制署。"
+Description: "臺灣衛生福利部疾病管制署「報告類型」代碼，代碼出版日期：2026-11-30；資料所屬單位：臺灣衛生福利部疾病管制署。"
 * ^caseSensitive = true
 * ^content = #complete
-* ^date = "2026-03-31"
+* ^date = "2026-11-30"
 * ^version = "0.1.0"
 * ^experimental = false
 * #smear "塗片報告"
@@ -24,7 +24,7 @@ ValueSet: CDCReportType
 Id: cdc-report-type
 Title: "CDC-TB檢驗通報-報告類型值集"
 Description: "CDC-TB檢驗通報-報告類型值集"
-* ^date = "2026-03-31"
+* ^date = "2026-11-30"
 * ^version = "0.1.0"
 * ^experimental = false
 * include codes from system CDCReportType

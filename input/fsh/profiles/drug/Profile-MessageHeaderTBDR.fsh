@@ -6,7 +6,7 @@ Description:    "此用藥通報訊息-MessageHeader TB Drug Profile說明本IG�
 * ^version = "0.1.0"
 
 * eventCoding.code = #drug
-* eventCoding.system = "https://tb.cdc.gov.tw/tb/CodeSystem/cdc-message-event"
+* eventCoding.system = "https://tbfhir.cdc.gov.tw/tb/CodeSystem/cdc-message-event"
 * sender 1..1 MS
 * sender only Reference(TWCoreOrganization)
 * focus 1..2

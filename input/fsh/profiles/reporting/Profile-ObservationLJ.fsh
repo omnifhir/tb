@@ -18,7 +18,7 @@ Description:    "此L-J培養結果報告-Observation LJ Profile說明本IG如�
     CDC 1..1 MS
 * code.coding[CDC].code = #lj
 * code.coding[CDC] from CDCReportType
-* code.coding[CDC].system = "https://tb.cdc.gov.tw/tb/CodeSystem/cdc-report-type"
+* code.coding[CDC].system = "https://tbfhir.cdc.gov.tw/tb/CodeSystem/cdc-report-type"
 * code.coding[CDC].system 1..1 MS
 * code.coding[CDC].code 1..1 MS
 * code.coding[CDC] ^short = "CDC內部代碼"

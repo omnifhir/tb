@@ -5,7 +5,7 @@ Description: "依據檢驗通報檢體-Specimen TB Reporting Profile呈現檢體
 Usage: #example
 * identifier.value = "S52131004218"
 * accessionIdentifier.value = "S52131004218"
-* type = https://tb.cdc.gov.tw/tb/CodeSystem/cdc-sampled-type#099
+* type = https://tbfhir.cdc.gov.tw/tb/CodeSystem/cdc-sampled-type#099
 * subject.reference = "Patient/example"
 * receivedTime = "2026-01-01T08:36:48+08:00"
 * collection.collectedDateTime = "2025-12-31"
@@ -17,7 +17,7 @@ Usage: #example
     </div>
     <p><b>代檢檢體編號(identifier)</b>：S52131004218</p>
     <p><b>院內檢體編號(accessionIdentifier)</b>：S52131004218</p>
-    <p><b>檢體種類(type)</b>：<span title=\"Codes:{https://tb.cdc.gov.tw/tb/CodeSystem/cdc-sampled-type 099}\">其他</span></p>
+    <p><b>檢體種類(type)</b>：<span title=\"Codes:{https://tbfhir.cdc.gov.tw/tb/CodeSystem/cdc-sampled-type 099}\">其他</span></p>
     <p><b>subject</b>：<a href=\"Patient-example.html\">Patient/example</a>
     </p>
     <p><b>實驗室檢體收件日(receivedTime)</b>：2026-01-01 08:36:48+0800</p>

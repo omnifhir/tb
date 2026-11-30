@@ -333,7 +333,7 @@ Mapping: TBReportingMessageHeader
 Id: TBReportingMessageHeader
 Title: "Mapping to MessageHeader TB Reporting"
 Source: ReportingModel
-Target: "https://tb.cdc.gov.tw/tb/StructureDefinition/MessageHeader-tb-reporting"
+Target: "https://tbfhir.cdc.gov.tw/tb/StructureDefinition/MessageHeader-tb-reporting"
 * lastModified -> "MessageHeader.meta.lastUpdated"
 * cdcReceivedUnit -> "MessageHeader.sender"
 
@@ -341,7 +341,7 @@ Mapping: TBReportingDiagnosticReport
 Id: TBReportingDiagnosticReport
 Title: "Mapping to DiagnosticReport TB Reporting"
 Source: ReportingModel
-Target: "https://tb.cdc.gov.tw/tb/StructureDefinition/DiagnosticReport-tb-reporting"
+Target: "https://tbfhir.cdc.gov.tw/tb/StructureDefinition/DiagnosticReport-tb-reporting"
 * idno -> "DiagnosticReport.subject"
 * smearResultId -> "DiagnosticReport.result"
 * cultureMgitResult -> "DiagnosticReport.result"
@@ -360,7 +360,7 @@ Mapping: TBReportingPatient
 Id: TBReportingPatient
 Title: "Mapping to Patient TB Reporting"
 Source: ReportingModel
-Target: "https://tb.cdc.gov.tw/tb/StructureDefinition/Patient-tb"
+Target: "https://tbfhir.cdc.gov.tw/tb/StructureDefinition/Patient-tb"
 * idno -> "Patient.identifier.where(type.coding.code = 'NNxxx').value"
 * name -> "Patient.name.text"
 * insuranceno -> "Patient.identifier.where(type.coding.code = 'HC').value"
@@ -371,14 +371,14 @@ Mapping: TBReportingOrganization
 Id: TBReportingOrganization
 Title: "Mapping to Organization TB Reporting"
 Source: ReportingModel
-Target: "https://tb.cdc.gov.tw/tb/StructureDefinition/Organization-tb"
+Target: "https://tbfhir.cdc.gov.tw/tb/StructureDefinition/Organization-tb"
 * cdcReceivedUnit -> "Organization.identifier"
 
 Mapping: TBReportingSpecimen
 Id: TBReportingSpecimen
 Title: "Mapping to Specimen TB Reporting"
 Source: ReportingModel
-Target: "https://tb.cdc.gov.tw/tb/StructureDefinition/Specimen-tb-reporting"
+Target: "https://tbfhir.cdc.gov.tw/tb/StructureDefinition/Specimen-tb-reporting"
 * labSampleNo -> "Specimen.identifier"
 * hospitalSamplingNo -> "Specimen.accessionIdentifier"
 * sampleType -> "Specimen.type"
@@ -390,7 +390,7 @@ Mapping: TBReportingObservationSmear
 Id: TBReportingObservationSmear
 Title: "Mapping to Observation Smear TB Reporting"
 Source: ReportingModel
-Target: "https://tb.cdc.gov.tw/tb/StructureDefinition/Observation-smear"
+Target: "https://tbfhir.cdc.gov.tw/tb/StructureDefinition/Observation-smear"
 * smearReportDate -> "Observation.effectiveDateTime"
 * smearMethodId -> "Observation.method"
 * smearResultId -> "Observation.valueCodeableConcept"
@@ -400,7 +400,7 @@ Mapping: TBReportingObservationMGIT
 Id: TBReportingObservationMGIT
 Title: "Mapping to Observation MGIT TB Reporting"
 Source: ReportingModel
-Target: "https://tb.cdc.gov.tw/tb/StructureDefinition/Observation-mgit"
+Target: "https://tbfhir.cdc.gov.tw/tb/StructureDefinition/Observation-mgit"
 * cultureMgitReportDate -> "Observation.effectiveDateTime"
 * cultureMgitResult -> "Observation.valueCodeableConcept"
 * samplingHospital -> "Observation.performer"
@@ -409,7 +409,7 @@ Mapping: TBReportingObservationLJ
 Id: TBReportingObservationLJ
 Title: "Mapping to Observation LJ TB Reporting"
 Source: ReportingModel
-Target: "https://tb.cdc.gov.tw/tb/StructureDefinition/Observation-lj"
+Target: "https://tbfhir.cdc.gov.tw/tb/StructureDefinition/Observation-lj"
 * cultureLjReportDate -> "Observation.effectiveDateTime"
 * cultureLjResult -> "Observation.valueCodeableConcept"
 * samplingHospital -> "Observation.performer"
@@ -418,7 +418,7 @@ Mapping: TBReportingObservationIdentify
 Id: TBReportingObservationIdentify
 Title: "Mapping to Observation Identify TB Reporting"
 Source: ReportingModel
-Target: "https://tb.cdc.gov.tw/tb/StructureDefinition/Observation-identify"
+Target: "https://tbfhir.cdc.gov.tw/tb/StructureDefinition/Observation-identify"
 * identifyReportDate -> "Observation.effectiveDateTime"
 * identifyMethodId -> "Observation.method"
 * bacteriumId -> "Observation.code"
@@ -430,7 +430,7 @@ Mapping: TBReportingObservationDrugSensitive1
 Id: TBReportingObservationDrugSensitive1
 Title: "Mapping to Observation Drug Sensitive 1 TB Reporting"
 Source: ReportingModel
-Target: "https://tb.cdc.gov.tw/tb/StructureDefinition/Observation-drug-sensitive-1"
+Target: "https://tbfhir.cdc.gov.tw/tb/StructureDefinition/Observation-drug-sensitive-1"
 * sensitive1ReportDate -> "Observation.effectiveDateTime"
 * drugSensitive1F01	 -> "Observation.component:f01.valueCodeableConcept"
 * drugSensitive1F02 -> "Observation.component:f02.valueCodeableConcept"
@@ -449,7 +449,7 @@ Mapping: TBReportingObservationDrugSensitive2
 Id: TBReportingObservationDrugSensitive2
 Title: "Mapping to Observation Drug Sensitive 2 TB Reporting"
 Source: ReportingModel
-Target: "https://tb.cdc.gov.tw/tb/StructureDefinition/Observation-drug-sensitive-2"
+Target: "https://tbfhir.cdc.gov.tw/tb/StructureDefinition/Observation-drug-sensitive-2"
 * sensitive2ReportDate -> "Observation.effectiveDateTime"
 * drugSensitive2S01	 -> "Observation.component:s01.valueCodeableConcept"
 * drugSensitive2S02 -> "Observation.component:s02.valueCodeableConcept"
@@ -477,7 +477,7 @@ Mapping: TBReportingObservationSputumPCR
 Id: TBReportingObservationSputumPCR
 Title: "Mapping to Observation Sputum PCR TB Reporting"
 Source: ReportingModel
-Target: "https://tb.cdc.gov.tw/tb/StructureDefinition/Observation-sputum-pcr"
+Target: "https://tbfhir.cdc.gov.tw/tb/StructureDefinition/Observation-sputum-pcr"
 * sputumPcrReportDate -> "Observation.effectiveDateTime"
 * sputumPcrResult -> "Observation.valueCodeableConcept"
 * sputumPcrNote -> "Observation.note"
@@ -487,7 +487,7 @@ Mapping: TBReportingObservationIGRA
 Id: TBReportingObservationIGRA
 Title: "Mapping to Observation IGRA TB Reporting"
 Source: ReportingModel
-Target: "https://tb.cdc.gov.tw/tb/StructureDefinition/Observation-igra"
+Target: "https://tbfhir.cdc.gov.tw/tb/StructureDefinition/Observation-igra"
 * igraReportDate -> "Observation.effectiveDateTime"
 * igraTypedDate -> "Observation.issued"
 * sampleItemIgra -> "Observation.valueBoolean"
@@ -505,7 +505,7 @@ Mapping: TBReportingObservationXpertMTBC
 Id: TBReportingObservationXpertMTBC
 Title: "Mapping to Observation Xpert MTBC TB Reporting"
 Source: ReportingModel
-Target: "https://tb.cdc.gov.tw/tb/StructureDefinition/Observation-xpert-mtbc"
+Target: "https://tbfhir.cdc.gov.tw/tb/StructureDefinition/Observation-xpert-mtbc"
 * xpertMtbcReportDate -> "Observation.effectiveDateTime"
 * xpertMtbcResult -> "Observation.valueCodeableConcept"
 * samplingHospital -> "Observation.performer"
@@ -514,7 +514,7 @@ Mapping: TBReportingObservationXpertRMP
 Id: TBReportingObservationXpertRMP
 Title: "Mapping to Observation Xpert RMP TB Reporting"
 Source: ReportingModel
-Target: "https://tb.cdc.gov.tw/tb/StructureDefinition/Observation-xpert-rmp"
+Target: "https://tbfhir.cdc.gov.tw/tb/StructureDefinition/Observation-xpert-rmp"
 * xpertRmpReportDate -> "Observation.effectiveDateTime"
 * xpertRmpResult -> "Observation.valueCodeableConcept"
 * samplingHospital -> "Observation.performer"
@@ -523,7 +523,7 @@ Mapping: TBReportingObservationGenotype
 Id: TBReportingObservationGenotype
 Title: "Mapping to Observation Genotype TB Reporting"
 Source: ReportingModel
-Target: "https://tb.cdc.gov.tw/tb/StructureDefinition/Observation-genotype"
+Target: "https://tbfhir.cdc.gov.tw/tb/StructureDefinition/Observation-genotype"
 * genotypeMtbcReportDate -> "Observation.effectiveDateTime"
 * samplingHospital -> "Observation.performer"
 * genotypeMtbcResult -> "Observation.component:MTBC.valueCodeableConcept"
@@ -534,7 +534,7 @@ Mapping: TBReportingObservationMoleculex
 Id: TBReportingObservationMoleculex
 Title: "Mapping to Observation Moleculex TB Reporting"
 Source: ReportingModel
-Target: "https://tb.cdc.gov.tw/tb/StructureDefinition/Observation-moleculex"
+Target: "https://tbfhir.cdc.gov.tw/tb/StructureDefinition/Observation-moleculex"
 * moleculexFlqReportDate -> "Observation.effectiveDateTime"
 * samplingHospital -> "Observation.performer"
 * moleculexFlqResult -> "Observation.component:FLQ.valueCodeableConcept"

@@ -21,7 +21,7 @@ Description:    "此分生二線藥物報告-Observation Moleculex Profile說明
     TWLaboratoryCategory 0..1
 * code.coding[CDC].code = #moleculex
 * code.coding[CDC] from CDCReportType
-* code.coding[CDC].system = "https://tb.cdc.gov.tw/tb/CodeSystem/cdc-report-type"
+* code.coding[CDC].system = "https://tbfhir.cdc.gov.tw/tb/CodeSystem/cdc-report-type"
 * code.coding[CDC].system 1..1 MS
 * code.coding[CDC].code 1..1 MS
 * code.coding[CDC] ^short = "CDC內部代碼"
@@ -60,7 +60,7 @@ Description:    "此分生二線藥物報告-Observation Moleculex Profile說明
 * component[FLQ].code.coding[CDC].system 1..1
 * component[FLQ].code.coding[CDC] from CDCMoleculex
 * component[FLQ].code.coding[CDC].code = #FLQ
-* component[FLQ].code.coding[CDC].system = "https://tb.cdc.gov.tw/tb/CodeSystem/cdc-moleculex"
+* component[FLQ].code.coding[CDC].system = "https://tbfhir.cdc.gov.tw/tb/CodeSystem/cdc-moleculex"
 * component[FLQ].code.coding[CDC] ^short = "CDC內部代碼"
 * component[FLQ].code.coding[LOINCObservationCode] from LOINCObservationCode (extensible)
 * component[FLQ].code.coding[LOINCObservationCode].system = "http://loinc.org"
@@ -88,7 +88,7 @@ Description:    "此分生二線藥物報告-Observation Moleculex Profile說明
 * component[KM].code.coding[CDC].system 1..1
 * component[KM].code.coding[CDC] from CDCMoleculex
 * component[KM].code.coding[CDC].code = #KM
-* component[KM].code.coding[CDC].system = "https://tb.cdc.gov.tw/tb/CodeSystem/cdc-moleculex"
+* component[KM].code.coding[CDC].system = "https://tbfhir.cdc.gov.tw/tb/CodeSystem/cdc-moleculex"
 * component[KM].code.coding[CDC] ^short = "CDC內部代碼"
 * component[KM].code.coding[LOINCObservationCode] from LOINCObservationCode (extensible)
 * component[KM].code.coding[LOINCObservationCode].system = "http://loinc.org"
@@ -116,7 +116,7 @@ Description:    "此分生二線藥物報告-Observation Moleculex Profile說明
 * component[AMK].code.coding[CDC].system 1..1
 * component[AMK].code.coding[CDC] from CDCMoleculex
 * component[AMK].code.coding[CDC].code = #AMK
-* component[AMK].code.coding[CDC].system = "https://tb.cdc.gov.tw/tb/CodeSystem/cdc-moleculex"
+* component[AMK].code.coding[CDC].system = "https://tbfhir.cdc.gov.tw/tb/CodeSystem/cdc-moleculex"
 * component[AMK].code.coding[CDC] ^short = "CDC內部代碼"
 * component[AMK].code.coding[LOINCObservationCode] from LOINCObservationCode (extensible)
 * component[AMK].code.coding[LOINCObservationCode].system = "http://loinc.org"
@@ -144,7 +144,7 @@ Description:    "此分生二線藥物報告-Observation Moleculex Profile說明
 * component[CM].code.coding[CDC].system 1..1
 * component[CM].code.coding[CDC] from CDCMoleculex
 * component[CM].code.coding[CDC].code = #CM
-* component[CM].code.coding[CDC].system = "https://tb.cdc.gov.tw/tb/CodeSystem/cdc-moleculex"
+* component[CM].code.coding[CDC].system = "https://tbfhir.cdc.gov.tw/tb/CodeSystem/cdc-moleculex"
 * component[CM].code.coding[CDC] ^short = "CDC內部代碼"
 * component[CM].code.coding[LOINCObservationCode] from LOINCObservationCode (extensible)
 * component[CM].code.coding[LOINCObservationCode].system = "http://loinc.org"
@@ -172,7 +172,7 @@ Description:    "此分生二線藥物報告-Observation Moleculex Profile說明
 * component[ETH].code.coding[CDC].system 1..1
 * component[ETH].code.coding[CDC] from CDCMoleculex
 * component[ETH].code.coding[CDC].code = #ETH
-* component[ETH].code.coding[CDC].system = "https://tb.cdc.gov.tw/tb/CodeSystem/cdc-moleculex"
+* component[ETH].code.coding[CDC].system = "https://tbfhir.cdc.gov.tw/tb/CodeSystem/cdc-moleculex"
 * component[ETH].code.coding[CDC] ^short = "CDC內部代碼"
 * component[ETH].code.coding[LOINCObservationCode] from LOINCObservationCode (extensible)
 * component[ETH].code.coding[LOINCObservationCode].system = "http://loinc.org"
@@ -200,7 +200,7 @@ Description:    "此分生二線藥物報告-Observation Moleculex Profile說明
 * component[PZA].code.coding[CDC].system 1..1
 * component[PZA].code.coding[CDC] from CDCMoleculex
 * component[PZA].code.coding[CDC].code = #PZA
-* component[PZA].code.coding[CDC].system = "https://tb.cdc.gov.tw/tb/CodeSystem/cdc-moleculex"
+* component[PZA].code.coding[CDC].system = "https://tbfhir.cdc.gov.tw/tb/CodeSystem/cdc-moleculex"
 * component[PZA].code.coding[CDC] ^short = "CDC內部代碼"
 * component[PZA].code.coding[LOINCObservationCode] from LOINCObservationCode (extensible)
 * component[PZA].code.coding[LOINCObservationCode].system = "http://loinc.org"

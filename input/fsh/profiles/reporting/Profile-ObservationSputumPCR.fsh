@@ -17,7 +17,7 @@ Description:    "此痰檢體病原體分生檢測報告-Observation Sputum PCR 
     CDC 1..1 MS
 * code.coding[CDC].code = #sputumPcr
 * code.coding[CDC] from CDCReportType
-* code.coding[CDC].system = "https://tb.cdc.gov.tw/tb/CodeSystem/cdc-report-type"
+* code.coding[CDC].system = "https://tbfhir.cdc.gov.tw/tb/CodeSystem/cdc-report-type"
 * code.coding[CDC].system 1..1 MS
 * code.coding[CDC].code 1..1 MS
 * code.coding[CDC] ^short = "CDC內部代碼"

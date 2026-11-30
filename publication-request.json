@@ -1,7 +1,7 @@
 {
     "package-id" : "tw.gov.mohw.cdc.tb",
     "version" : "0.1.0",
-    "path" : "https://tb.cdc.gov.tw/tb/0.1.0",
+    "path" : "https://tbfhir.cdc.gov.tw/tb/0.1.0",
     "mode" : "milestone",
     "status" : "ballot",
     "sequence" : "Releases",

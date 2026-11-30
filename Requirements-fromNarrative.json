@@ -1,7 +1,7 @@
 {
   "resourceType" : "Requirements",
   "id" : "fromNarrative",
-  "url" : "https://tb.cdc.gov.tw/tb/Requirements/fromNarrative",
+  "url" : "https://tbfhir.cdc.gov.tw/tb/Requirements/fromNarrative",
   "name" : "FromNarrative",
   "title" : "Narrative Conformance Statements",
   "status" : "active",

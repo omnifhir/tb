@@ -5,11 +5,11 @@ Description: "依據L-J培養結果報告-Observation LJ Profile呈現L-J培養�
 Usage: #example
 * status = #final
 * category[twcore] = http://terminology.hl7.org/CodeSystem/observation-category#laboratory
-* code.coding[CDC] = https://tb.cdc.gov.tw/tb/CodeSystem/cdc-report-type#lj
+* code.coding[CDC] = https://tbfhir.cdc.gov.tw/tb/CodeSystem/cdc-report-type#lj
 * subject.reference = "Patient/example"
 * effectiveDateTime = "2026-02-09"
 * performer.reference = "Organization/hosp"
-* valueCodeableConcept = https://tb.cdc.gov.tw/tb/CodeSystem/cdc-culture-result#-
+* valueCodeableConcept = https://tbfhir.cdc.gov.tw/tb/CodeSystem/cdc-culture-result#-
 
 * text.status = #generated
 * text.div = "<div xmlns=\"http://www.w3.org/1999/xhtml\">
@@ -19,10 +19,10 @@ Usage: #example
         <p><b>status</b>：Final</p>
     <p><b>category</b>：<span title=\"Codes:{http://terminology.hl7.org/CodeSystem/observation-category
             laboratory}\">Laboratory</span></p>
-    <p><b>code</b>：<span title=\"Codes:{https://tb.cdc.gov.tw/tb/CodeSystem/cdc-report-type lj}\">L-J培養結果報告</span></p>
+    <p><b>code</b>：<span title=\"Codes:{https://tbfhir.cdc.gov.tw/tb/CodeSystem/cdc-report-type lj}\">L-J培養結果報告</span></p>
     <p><b>subject</b>：<a href=\"Patient-example.html\">Patient/example</a>
     </p>
     <p><b>L-J培養結果報告日期(effective)</b>：2026-02-09</p>
     <p><b>送驗單位(performer)</b>：<a href=\"Organization-hosp.html\">Organization/hosp</a></p>
-    <p><b>L-J培養結果(value)</b>：<span title=\"Codes:{https://tb.cdc.gov.tw/tb/CodeSystem/cdc-culture-result -}\">陰性</span></p>
+    <p><b>L-J培養結果(value)</b>：<span title=\"Codes:{https://tbfhir.cdc.gov.tw/tb/CodeSystem/cdc-culture-result -}\">陰性</span></p>
 </div>"

@@ -6,7 +6,7 @@ Description:    "此檢驗通報-Bundle TB Reporting Profile說明本IG如何進
 * ^version = "0.1.0"
 * meta 1..1
 * meta.profile 1..1
-* meta.profile = "https://tb.cdc.gov.tw/tb/StructureDefinition/Bundle-tb-reporting"
+* meta.profile = "https://tbfhir.cdc.gov.tw/tb/StructureDefinition/Bundle-tb-reporting"
 * type = #message
 
 * entry 3..* MS

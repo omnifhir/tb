@@ -82,7 +82,7 @@ Mapping: TBCheckDiagnosticReport
 Id: TBCheckDiagnosticReport
 Title: "Mapping to DiagnosticReport TB Check"
 Source: CheckModel
-Target: "https://tb.cdc.gov.tw/tb/StructureDefinition/DiagnosticReport-tb-check"
+Target: "https://tbfhir.cdc.gov.tw/tb/StructureDefinition/DiagnosticReport-tb-check"
 * h2 -> "DiagnosticReport.performer"
 * h9 -> "DiagnosticReport.subject"
 * h11 -> "DiagnosticReport.encounter"
@@ -96,14 +96,14 @@ Mapping: TBCheckOrganization
 Id: TBCheckOrganization
 Title: "Mapping to Organization TB"
 Source: CheckModel
-Target: "https://tb.cdc.gov.tw/tb/StructureDefinition/Organization-tb"
+Target: "https://tbfhir.cdc.gov.tw/tb/StructureDefinition/Organization-tb"
 * h2 -> "Organization.identifier"
 
 Mapping: TBCheckPatient
 Id: TBCheckPatient
 Title: "Mapping to Patient TB"
 Source: CheckModel
-Target: "https://tb.cdc.gov.tw/tb/StructureDefinition/Patient-tb"
+Target: "https://tbfhir.cdc.gov.tw/tb/StructureDefinition/Patient-tb"
 * h9 -> "Patient.identifier.where(type.coding.code = 'NNxxx').value"
 * h90 -> "Patient.identifier.where(type.coding.code = 'MR').value"
 
@@ -111,7 +111,7 @@ Mapping: TBCheckEncounter
 Id: TBCheckEncounter
 Title: "Mapping to Encounter TB Check"
 Source: CheckModel
-Target: "https://tb.cdc.gov.tw/tb/StructureDefinition/Encounter-tb-check"
+Target: "https://tbfhir.cdc.gov.tw/tb/StructureDefinition/Encounter-tb-check"
 * h11 -> "Encounter.period.start"
 * h15 -> "Encounter.reasonCode"
 
@@ -119,14 +119,14 @@ Mapping: TBCheckPractitioner
 Id: TBCheckPractitioner
 Title: "Mapping to Practitioner TB"
 Source: CheckModel
-Target: "https://tb.cdc.gov.tw/tb/StructureDefinition/Practitioner-tb"
+Target: "https://tbfhir.cdc.gov.tw/tb/StructureDefinition/Practitioner-tb"
 * h17 -> "Practitioner.identifier.where(type.coding.code = 'NNxxx').value"
 
 Mapping: TBCheckObservation
 Id: TBCheckObservation
 Title: "Mapping to Observation TB Check"
 Source: CheckModel
-Target: "https://tb.cdc.gov.tw/tb/StructureDefinition/Observation-tb-check"
+Target: "https://tbfhir.cdc.gov.tw/tb/StructureDefinition/Observation-tb-check"
 * h20 -> "Observation.effectiveDateTime"
 * r1 -> "Observation.identifier.value"
 * r2 -> "Observation.code"

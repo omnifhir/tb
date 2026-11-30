@@ -1,10 +1,10 @@
 CodeSystem: CDCIdentifyMethod
 Id: cdc-identify-method
 Title: "CDC-TB檢驗通報-菌種鑑定方法"
-Description: "臺灣衛生福利部疾病管制署「菌種鑑定方法」代碼，代碼出版日期：2026-03-31；資料所屬單位：臺灣衛生福利部疾病管制署。"
+Description: "臺灣衛生福利部疾病管制署「菌種鑑定方法」代碼，代碼出版日期：2026-11-30；資料所屬單位：臺灣衛生福利部疾病管制署。"
 * ^caseSensitive = true
 * ^content = #complete
-* ^date = "2026-03-31"
+* ^date = "2026-11-30"
 * ^version = "0.1.0"
 * ^experimental = false
 * #1 "生化鑑定"
@@ -15,7 +15,7 @@ ValueSet: CDCIdentifyMethod
 Id: cdc-identify-method
 Title: "CDC-TB檢驗通報-菌種鑑定方法值集"
 Description: "CDC-TB檢驗通報-菌種鑑定方法值集"
-* ^date = "2026-03-31"
+* ^date = "2026-11-30"
 * ^version = "0.1.0"
 * ^experimental = false
 * include codes from system CDCIdentifyMethod
@@ -23,10 +23,10 @@ Description: "CDC-TB檢驗通報-菌種鑑定方法值集"
 CodeSystem: CDCIdentifyResult
 Id: cdc-identify-result
 Title: "CDC-TB檢驗通報-菌種鑑定結果"
-Description: "臺灣衛生福利部疾病管制署「菌種鑑定結果」代碼，代碼出版日期：2026-03-31；資料所屬單位：臺灣衛生福利部疾病管制署。"
+Description: "臺灣衛生福利部疾病管制署「菌種鑑定結果」代碼，代碼出版日期：2026-11-30；資料所屬單位：臺灣衛生福利部疾病管制署。"
 * ^caseSensitive = true
 * ^content = #complete
-* ^date = "2026-03-31"
+* ^date = "2026-11-30"
 * ^version = "0.1.0"
 * ^experimental = false
 * #M "MTBC"
@@ -39,7 +39,7 @@ ValueSet: CDCIdentifyResult
 Id: cdc-identify-result
 Title: "CDC-TB檢驗通報-菌種鑑定結果值集"
 Description: "CDC-TB檢驗通報-菌種鑑定結果值集"
-* ^date = "2026-03-31"
+* ^date = "2026-11-30"
 * ^version = "0.1.0"
 * ^experimental = false
 * include codes from system CDCIdentifyResult
@@ -47,10 +47,10 @@ Description: "CDC-TB檢驗通報-菌種鑑定結果值集"
 CodeSystem: CDCBacterium
 Id: cdc-bacterium
 Title: "CDC-TB檢驗通報-菌種鑑定名稱"
-Description: "臺灣衛生福利部疾病管制署「菌種鑑定名稱」代碼，代碼出版日期：2026-03-31；資料所屬單位：臺灣衛生福利部疾病管制署。"
+Description: "臺灣衛生福利部疾病管制署「菌種鑑定名稱」代碼，代碼出版日期：2026-11-30；資料所屬單位：臺灣衛生福利部疾病管制署。"
 * ^caseSensitive = true
 * ^content = #complete
-* ^date = "2026-03-31"
+* ^date = "2026-11-30"
 * ^version = "0.1.0"
 * ^experimental = false
 * #M01 "M.tuberculosis"
@@ -120,7 +120,7 @@ ValueSet: CDCBacterium
 Id: cdc-bacterium
 Title: "CDC-TB檢驗通報-菌種鑑定名稱值集"
 Description: "CDC-TB檢驗通報-菌種鑑定名稱值集"
-* ^date = "2026-03-31"
+* ^date = "2026-11-30"
 * ^version = "0.1.0"
 * ^experimental = false
 * CDCBacterium#M01 "M.tuberculosis"

@@ -119,7 +119,7 @@ Mapping: TBDRMessageHeader
 Id: TBDRMessageHeader
 Title: "Mapping to MessageHeader TB Drug"
 Source: DrugModel
-Target: "https://tb.cdc.gov.tw/tb/StructureDefinition/MessageHeader-tb-drug"
+Target: "https://tbfhir.cdc.gov.tw/tb/StructureDefinition/MessageHeader-tb-drug"
 * seqNo -> "MessageHeader.id"
 * hospId -> "MessageHeader.sender"
 * hospSeqNo -> "MessageHeader.focus"
@@ -129,7 +129,7 @@ Mapping: TBDRMedicationRequest
 Id: TBDRMedicationRequest
 Title: "Mapping to MedicationRequest TB Drug"
 Source: DrugModel
-Target: "https://tb.cdc.gov.tw/tb/StructureDefinition/MedicationRequest-tb-drug"
+Target: "https://tbfhir.cdc.gov.tw/tb/StructureDefinition/MedicationRequest-tb-drug"
 * hospSeqNo -> "MedicationRequest.identifier"
 * drugNo -> "MedicationRequest.medicationCodeableConcept"
 * id -> "MedicationRequest.subject"
@@ -151,7 +151,7 @@ Mapping: TBDRPatient
 Id: TBDRPatient
 Title: "Mapping to Patient TB Drug"
 Source: DrugModel
-Target: "https://tb.cdc.gov.tw/tb/StructureDefinition/Patient-tb"
+Target: "https://tbfhir.cdc.gov.tw/tb/StructureDefinition/Patient-tb"
 * id -> "Patient.identifier.where(type.coding.code = 'NNxxx').value"
 * hospitalId -> "Patient.identifier.where(type.coding.code = 'MR').value"
 
@@ -159,7 +159,7 @@ Mapping: TBDROrganization
 Id: TBDROrganization
 Title: "Mapping to Organization TB Drug"
 Source: DrugModel
-Target: "https://tb.cdc.gov.tw/tb/StructureDefinition/Organization-tb"
+Target: "https://tbfhir.cdc.gov.tw/tb/StructureDefinition/Organization-tb"
 * hospId -> "Organization.identifier"
 * traninhospid -> "Organization.identifier"
 
@@ -167,14 +167,14 @@ Mapping: TBDRSpecimen
 Id: TBDRSpecimen
 Title: "Mapping to Specimen TB Drug"
 Source: DrugModel
-Target: "https://tb.cdc.gov.tw/tb/StructureDefinition/Specimen-tb-drug"
+Target: "https://tbfhir.cdc.gov.tw/tb/StructureDefinition/Specimen-tb-drug"
 * sampleCode -> "Specimen.identifier"
 
 Mapping: TBDREncounter
 Id: TBDREncounter
 Title: "Mapping to Encounter TB Drug"
 Source: DrugModel
-Target: "https://tb.cdc.gov.tw/tb/StructureDefinition/Encounter-tb-drug"
+Target: "https://tbfhir.cdc.gov.tw/tb/StructureDefinition/Encounter-tb-drug"
 * caseStatus -> "Encounter.class"
 * funcType -> "Encounter.serviceType"
 * caseInDate -> "Encounter.period.start"
@@ -189,7 +189,7 @@ Mapping: TBDProcedure
 Id: TBDRProcedure
 Title: "Mapping to Procedure TB Drug"
 Source: DrugModel
-Target: "https://tb.cdc.gov.tw/tb/StructureDefinition/Procedure-tb-drug"
+Target: "https://tbfhir.cdc.gov.tw/tb/StructureDefinition/Procedure-tb-drug"
 * cureitemn01 -> "Procedure.code.text"
 * cureitemn02 -> "Procedure.code.text"
 * cureitemn03 -> "Procedure.code.text"

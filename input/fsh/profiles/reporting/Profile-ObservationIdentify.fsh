@@ -19,7 +19,7 @@ Description:    "此菌種鑑定報告-Observation Identify Profile說明本IG�
     CDC 1..1 MS
 
 * code.coding[CDC] from CDCBacterium
-* code.coding[CDC].system = "https://tb.cdc.gov.tw/tb/CodeSystem/cdc-bacterium"
+* code.coding[CDC].system = "https://tbfhir.cdc.gov.tw/tb/CodeSystem/cdc-bacterium"
 * code.coding[CDC].system 1..1 MS
 * code.coding[CDC].code 1..1 MS
 * code.coding[CDC] ^short = "CDC內部代碼"

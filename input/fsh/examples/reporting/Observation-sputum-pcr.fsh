@@ -5,11 +5,11 @@ Description: "依據痰檢體病原體分生檢測報告-Observation Smear Profi
 Usage: #example
 * status = #final
 * category[twcore] = http://terminology.hl7.org/CodeSystem/observation-category#laboratory
-* code.coding[CDC] = https://tb.cdc.gov.tw/tb/CodeSystem/cdc-report-type#sputumPcr
+* code.coding[CDC] = https://tbfhir.cdc.gov.tw/tb/CodeSystem/cdc-report-type#sputumPcr
 * subject.reference = "Patient/example"
 * effectiveDateTime = "2026-02-13"
 * performer.reference = "Organization/hosp"
-* valueCodeableConcept = https://tb.cdc.gov.tw/tb/CodeSystem/cdc-sputum-pcr-result#B
+* valueCodeableConcept = https://tbfhir.cdc.gov.tw/tb/CodeSystem/cdc-sputum-pcr-result#B
 * note.text = "痰檢體病原體分生檢測結果備註"
 
 * text.status = #generated
@@ -20,13 +20,13 @@ Usage: #example
     <p><b>status</b>：Final</p>
     <p><b>category</b>：<span title=\"Codes:{http://terminology.hl7.org/CodeSystem/observation-category
             laboratory}\">Laboratory</span></p>
-    <p><b>code</b>：<span title=\"Codes:{https://tb.cdc.gov.tw/tb/CodeSystem/cdc-report-type
+    <p><b>code</b>：<span title=\"Codes:{https://tbfhir.cdc.gov.tw/tb/CodeSystem/cdc-report-type
             sputumPcr}\">痰檢體病原體分生檢測報告</span></p>
     <p><b>subject</b>：<a href=\"Patient-example.html\">Patient/example</a>
     </p>
     <p><b>痰檢體病原體分生檢測報告日期(effective)</b>：2026-02-13</p>
     <p><b>送驗單位(performer)</b>：<a href=\"Organization-hosp.html\">Organization/hosp</a></p>
-    <p><b>痰檢體病原體分生檢測結果(value)</b>：<span title=\"Codes:{https://tb.cdc.gov.tw/tb/CodeSystem/cdc-sputum-pcr-result B}\">無法判定</span></p>
+    <p><b>痰檢體病原體分生檢測結果(value)</b>：<span title=\"Codes:{https://tbfhir.cdc.gov.tw/tb/CodeSystem/cdc-sputum-pcr-result B}\">無法判定</span></p>
     
     <blockquote>
         <div>

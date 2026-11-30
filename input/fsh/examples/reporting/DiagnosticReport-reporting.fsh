@@ -43,8 +43,8 @@ Usage: #example
         </tr>
         <tr>
             <td><a href=\"Observation-smear.html\"><span
-                        title=\"Codes:{https://tb.cdc.gov.tw/tb/CodeSystem/cdc-report-type smear}\">塗片報告</span></a></td>
-            <td><span title=\"Codes:{https://tb.cdc.gov.tw/tb/CodeSystem/cdc-smear-result -}\">陰性</span></td>
+                        title=\"Codes:{https://tbfhir.cdc.gov.tw/tb/CodeSystem/cdc-report-type smear}\">塗片報告</span></a></td>
+            <td><span title=\"Codes:{https://tbfhir.cdc.gov.tw/tb/CodeSystem/cdc-smear-result -}\">陰性</span></td>
             <td>Final</td>
             <td />
             <td>2026-01-01 08:36:48+0800</td>
@@ -52,18 +52,18 @@ Usage: #example
         </tr>
         <tr>
             <td><a href=\"Observation-mgit.html\"><span
-                        title=\"Codes:{https://tb.cdc.gov.tw/tb/CodeSystem/cdc-report-type mgit}\">MGIT培養結果報告</span></a>
+                        title=\"Codes:{https://tbfhir.cdc.gov.tw/tb/CodeSystem/cdc-report-type mgit}\">MGIT培養結果報告</span></a>
             </td>
-            <td><span title=\"Codes:{https://tb.cdc.gov.tw/tb/CodeSystem/cdc-culture-result -}\">陰性</span></td>
+            <td><span title=\"Codes:{https://tbfhir.cdc.gov.tw/tb/CodeSystem/cdc-culture-result -}\">陰性</span></td>
             <td>Final</td>
             <td />
             <td>2026-01-23</td>
             <td />
         </tr>
         <tr>
-            <td><a href=\"Observation-lj.html\"><span title=\"Codes:{https://tb.cdc.gov.tw/tb/CodeSystem/cdc-report-type
+            <td><a href=\"Observation-lj.html\"><span title=\"Codes:{https://tbfhir.cdc.gov.tw/tb/CodeSystem/cdc-report-type
                         lj}\">L-J培養結果報告</span></a></td>
-            <td><span title=\"Codes:{https://tb.cdc.gov.tw/tb/CodeSystem/cdc-culture-result -}\">陰性</span></td>
+            <td><span title=\"Codes:{https://tbfhir.cdc.gov.tw/tb/CodeSystem/cdc-culture-result -}\">陰性</span></td>
             <td>Final</td>
             <td />
             <td>2026-02-09</td>
@@ -71,8 +71,8 @@ Usage: #example
         </tr>
         <tr>
             <td><a href=\"Observation-identify.html\"><span
-                        title=\"Codes:{https://tb.cdc.gov.tw/tb/CodeSystem/cdc-bacterium M01}\">菌種鑑定報告-M.tuberculosis</span></a></td>
-            <td><span title=\"Codes:{https://tb.cdc.gov.tw/tb/CodeSystem/cdc-identify-result M}\">MTBC</span></td>
+                        title=\"Codes:{https://tbfhir.cdc.gov.tw/tb/CodeSystem/cdc-bacterium M01}\">菌種鑑定報告-M.tuberculosis</span></a></td>
+            <td><span title=\"Codes:{https://tbfhir.cdc.gov.tw/tb/CodeSystem/cdc-identify-result M}\">MTBC</span></td>
             <td>Final</td>
             <td />
             <td>2026-01-01 08:36:48+0800</td>
@@ -80,7 +80,7 @@ Usage: #example
         </tr>
         <tr>
             <td><a href=\"Observation-drug-sensitive-1.html\"><span
-                        title=\"Codes:{https://tb.cdc.gov.tw/tb/CodeSystem/cdc-report-type
+                        title=\"Codes:{https://tbfhir.cdc.gov.tw/tb/CodeSystem/cdc-report-type
                         sensitive1}\">一線藥敏報告</span></a></td>
             <td />
             <td>Final</td>
@@ -96,7 +96,7 @@ Usage: #example
         </tr>
         <tr>
             <td><a href=\"Observation-drug-sensitive-2.html\"><span
-                        title=\"Codes:{https://tb.cdc.gov.tw/tb/CodeSystem/cdc-report-type
+                        title=\"Codes:{https://tbfhir.cdc.gov.tw/tb/CodeSystem/cdc-report-type
                         sensitive2}\">二線藥敏報告</span></a></td>
             <td />
             <td>Final</td>
@@ -112,9 +112,9 @@ Usage: #example
         </tr>
         <tr>
             <td><a href=\"Observation-sputum-pcr.html\"><span
-                        title=\"Codes:{https://tb.cdc.gov.tw/tb/CodeSystem/cdc-report-type
+                        title=\"Codes:{https://tbfhir.cdc.gov.tw/tb/CodeSystem/cdc-report-type
                         sputumPcr}\">痰檢體病原體分生檢測報告</span></a></td>
-            <td><span title=\"Codes:{https://tb.cdc.gov.tw/tb/CodeSystem/cdc-sputum-pcr-result B}\">無法判定</span></td>
+            <td><span title=\"Codes:{https://tbfhir.cdc.gov.tw/tb/CodeSystem/cdc-sputum-pcr-result B}\">無法判定</span></td>
             <td>Final</td>
             <td>
                 <blockquote>
@@ -128,7 +128,7 @@ Usage: #example
         </tr>
         <tr>
             <td><a href=\"Observation-igra.html\"><span
-                        title=\"Codes:{https://tb.cdc.gov.tw/tb/CodeSystem/cdc-report-type igra}\">IGRA報告</span></a>
+                        title=\"Codes:{https://tbfhir.cdc.gov.tw/tb/CodeSystem/cdc-report-type igra}\">IGRA報告</span></a>
             </td>
             <td>true</td>
             <td>Final</td>
@@ -144,9 +144,9 @@ Usage: #example
         </tr>
         <tr>
             <td><a href=\"Observation-xpert-mtbc.html\"><span
-                        title=\"Codes:{https://tb.cdc.gov.tw/tb/CodeSystem/cdc-report-type xpertMTBC}\">Xpert
+                        title=\"Codes:{https://tbfhir.cdc.gov.tw/tb/CodeSystem/cdc-report-type xpertMTBC}\">Xpert
                         MTBC報告</span></a></td>
-            <td><span title=\"Codes:{https://tb.cdc.gov.tw/tb/CodeSystem/cdc-xpert-mtbc 1}\">MTBC陽性</span></td>
+            <td><span title=\"Codes:{https://tbfhir.cdc.gov.tw/tb/CodeSystem/cdc-xpert-mtbc 1}\">MTBC陽性</span></td>
             <td>Final</td>
             <td />
             <td>2026-02-04</td>
@@ -154,9 +154,9 @@ Usage: #example
         </tr>
         <tr>
             <td><a href=\"Observation-xpert-rmp.html\"><span
-                        title=\"Codes:{https://tb.cdc.gov.tw/tb/CodeSystem/cdc-report-type xpertRMP}\">Xpert
+                        title=\"Codes:{https://tbfhir.cdc.gov.tw/tb/CodeSystem/cdc-report-type xpertRMP}\">Xpert
                         RMP報告</span></a></td>
-            <td><span title=\"Codes:{https://tb.cdc.gov.tw/tb/CodeSystem/cdc-xpert-rmp S}\">敏感</span></td>
+            <td><span title=\"Codes:{https://tbfhir.cdc.gov.tw/tb/CodeSystem/cdc-xpert-rmp S}\">敏感</span></td>
             <td>Final</td>
             <td />
             <td>2026-02-04</td>
@@ -164,7 +164,7 @@ Usage: #example
         </tr>
         <tr>
             <td><a href=\"Observation-genotype.html\"><span
-                        title=\"Codes:{https://tb.cdc.gov.tw/tb/CodeSystem/cdc-report-type
+                        title=\"Codes:{https://tbfhir.cdc.gov.tw/tb/CodeSystem/cdc-report-type
                         genotype}\">分生一線藥物報告</span></a></td>
             <td />
             <td>Final</td>
@@ -174,7 +174,7 @@ Usage: #example
         </tr>
         <tr>
             <td><a href=\"Observation-moleculex.html\"><span
-                        title=\"Codes:{https://tb.cdc.gov.tw/tb/CodeSystem/cdc-report-type
+                        title=\"Codes:{https://tbfhir.cdc.gov.tw/tb/CodeSystem/cdc-report-type
                         moleculex}\">分生二線藥物報告</span></a></td>
             <td />
             <td>Final</td>

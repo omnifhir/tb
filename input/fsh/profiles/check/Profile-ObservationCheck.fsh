@@ -14,7 +14,7 @@ Description:    "此生化檢查-Observation TB Check Profile說明本IG如何�
 
 * status = #final
 * interpretation 0..1 MS
-* interpretation from https://tb.cdc.gov.tw/tb/ValueSet/observation-interpretation
+* interpretation from https://tbfhir.cdc.gov.tw/tb/ValueSet/observation-interpretation
 
 * identifier ^short = "報告序號"
 * code.text ^short = "檢驗項目名稱"

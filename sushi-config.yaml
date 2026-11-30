@@ -4,7 +4,7 @@
 # │  see: https://fshschool.org/docs/sushi/configuration/.                                         │
 # ╰────────────────────────────────────────────────────────────────────────────────────────────────╯
 id: tw.gov.mohw.cdc.tb
-canonical: https://tb.cdc.gov.tw/tb
+canonical: https://tbfhir.cdc.gov.tw/tb
 name: TWTB
 title: "臺灣結核病實作指引"
 description: 臺灣結核病實作指引(Taiwan Tuberculosis Implementation Guide，TWTB IG)
@@ -12,7 +12,8 @@ status: active # draft | active | retired | unknown
 version: 0.1.0
 fhirVersion: 4.0.1
 copyrightYear: 2026+
-releaseLabel: ci-build # ci-build | draft | qa-preview | ballot | trial-use | release | update | normative+trial-use
+releaseLabel: release
+#releaseLabel: ci-build # ci-build | draft | qa-preview | ballot | trial-use | release | update | normative+trial-use
 license: CC0-1.0 # https://www.hl7.org/fhir/valueset-spdx-license.html
 jurisdiction: urn:iso:std:iso:3166#TW # https://www.hl7.org/fhir/valueset-jurisdiction.html
 publisher:

@@ -8,19 +8,19 @@ Usage: #example
 * subject.reference = "Patient/example"
 * effectiveDateTime = "2026-02-14"
 * performer.reference = "Organization/hosp"
-* code.coding[CDC] = https://tb.cdc.gov.tw/tb/CodeSystem/cdc-report-type#genotype
+* code.coding[CDC] = https://tbfhir.cdc.gov.tw/tb/CodeSystem/cdc-report-type#genotype
 
-* component[MTBC].code.coding[CDC].system = "https://tb.cdc.gov.tw/tb/CodeSystem/cdc-genotype"
+* component[MTBC].code.coding[CDC].system = "https://tbfhir.cdc.gov.tw/tb/CodeSystem/cdc-genotype"
 * component[MTBC].code.coding[CDC].code = #MTBC
-* component[MTBC].valueCodeableConcept = https://tb.cdc.gov.tw/tb/CodeSystem/cdc-genotype-moleculex-result#U
+* component[MTBC].valueCodeableConcept = https://tbfhir.cdc.gov.tw/tb/CodeSystem/cdc-genotype-moleculex-result#U
 
-* component[RMP].code.coding[CDC].system = "https://tb.cdc.gov.tw/tb/CodeSystem/cdc-genotype"
+* component[RMP].code.coding[CDC].system = "https://tbfhir.cdc.gov.tw/tb/CodeSystem/cdc-genotype"
 * component[RMP].code.coding[CDC].code = #RMP
-* component[RMP].valueCodeableConcept = https://tb.cdc.gov.tw/tb/CodeSystem/cdc-genotype-moleculex-result#U
+* component[RMP].valueCodeableConcept = https://tbfhir.cdc.gov.tw/tb/CodeSystem/cdc-genotype-moleculex-result#U
 
-* component[INH].code.coding[CDC].system = "https://tb.cdc.gov.tw/tb/CodeSystem/cdc-genotype"
+* component[INH].code.coding[CDC].system = "https://tbfhir.cdc.gov.tw/tb/CodeSystem/cdc-genotype"
 * component[INH].code.coding[CDC].code = #INH
-* component[INH].valueCodeableConcept = https://tb.cdc.gov.tw/tb/CodeSystem/cdc-genotype-moleculex-result#U
+* component[INH].valueCodeableConcept = https://tbfhir.cdc.gov.tw/tb/CodeSystem/cdc-genotype-moleculex-result#U
 
 * text.status = #generated
 * text.div = "<div xmlns=\"http://www.w3.org/1999/xhtml\">
@@ -30,7 +30,7 @@ Usage: #example
     <p><b>status</b>: Final</p>
     <p><b>category</b>: <span title=\"Codes:{http://terminology.hl7.org/CodeSystem/observation-category
             laboratory}\">Laboratory</span></p>
-    <p><b>code</b>: <span title=\"Codes:{https://tb.cdc.gov.tw/tb/CodeSystem/cdc-report-type genotype}\">分生一線藥物報告</span>
+    <p><b>code</b>: <span title=\"Codes:{https://tbfhir.cdc.gov.tw/tb/CodeSystem/cdc-report-type genotype}\">分生一線藥物報告</span>
     </p>
     <p><b>subject</b>: <a href=\"Patient-example.html\">Patient/example</a>
     </p>
@@ -38,20 +38,20 @@ Usage: #example
     <p><b>送驗單位(performer)</b>: <a href=\"Organization-hosp.html\">Organization/hosp</a></p>
     <blockquote>
         <p><b>component</b></p>
-        <p><b>code</b>: <span title=\"Codes:{https://tb.cdc.gov.tw/tb/CodeSystem/cdc-genotype MTBC}\">MTBC</span></p>
-        <p><b>value</b>: <span title=\"Codes:{https://tb.cdc.gov.tw/tb/CodeSystem/cdc-genotype-moleculex-result
+        <p><b>code</b>: <span title=\"Codes:{https://tbfhir.cdc.gov.tw/tb/CodeSystem/cdc-genotype MTBC}\">MTBC</span></p>
+        <p><b>value</b>: <span title=\"Codes:{https://tbfhir.cdc.gov.tw/tb/CodeSystem/cdc-genotype-moleculex-result
                 U}\">無法判定</span></p>
     </blockquote>
     <blockquote>
         <p><b>component</b></p>
-        <p><b>code</b>: <span title=\"Codes:{https://tb.cdc.gov.tw/tb/CodeSystem/cdc-genotype RMP}\">RMP</span></p>
-        <p><b>value</b>: <span title=\"Codes:{https://tb.cdc.gov.tw/tb/CodeSystem/cdc-genotype-moleculex-result
+        <p><b>code</b>: <span title=\"Codes:{https://tbfhir.cdc.gov.tw/tb/CodeSystem/cdc-genotype RMP}\">RMP</span></p>
+        <p><b>value</b>: <span title=\"Codes:{https://tbfhir.cdc.gov.tw/tb/CodeSystem/cdc-genotype-moleculex-result
                 U}\">無法判定</span></p>
     </blockquote>
     <blockquote>
         <p><b>component</b></p>
-        <p><b>code</b>: <span title=\"Codes:{https://tb.cdc.gov.tw/tb/CodeSystem/cdc-genotype INH}\">INH</span></p>
-        <p><b>value</b>: <span title=\"Codes:{https://tb.cdc.gov.tw/tb/CodeSystem/cdc-genotype-moleculex-result
+        <p><b>code</b>: <span title=\"Codes:{https://tbfhir.cdc.gov.tw/tb/CodeSystem/cdc-genotype INH}\">INH</span></p>
+        <p><b>value</b>: <span title=\"Codes:{https://tbfhir.cdc.gov.tw/tb/CodeSystem/cdc-genotype-moleculex-result
                 U}\">無法判定</span></p>
     </blockquote>
 </div>"

@@ -6,7 +6,7 @@ Description:    "此生化檢查通報訊息-MessageHeader TB Check Profile說�
 * ^version = "0.1.0"
 
 * eventCoding.code = #check
-* eventCoding.system = "https://tb.cdc.gov.tw/tb/CodeSystem/cdc-message-event"
+* eventCoding.system = "https://tbfhir.cdc.gov.tw/tb/CodeSystem/cdc-message-event"
 
 * focus 1..
 * focus only Reference(DiagnosticReportTBCheck)

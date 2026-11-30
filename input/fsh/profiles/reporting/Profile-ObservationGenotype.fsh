@@ -21,7 +21,7 @@ Description:    "此分生一線藥物報告-Observation Genotype Profile說明�
     TWLaboratoryCategory 0..1
 * code.coding[CDC].code = #genotype
 * code.coding[CDC] from CDCReportType
-* code.coding[CDC].system = "https://tb.cdc.gov.tw/tb/CodeSystem/cdc-report-type"
+* code.coding[CDC].system = "https://tbfhir.cdc.gov.tw/tb/CodeSystem/cdc-report-type"
 * code.coding[CDC].system 1..1 MS
 * code.coding[CDC].code 1..1 MS
 * code.coding[CDC] ^short = "CDC內部代碼"
@@ -57,7 +57,7 @@ Description:    "此分生一線藥物報告-Observation Genotype Profile說明�
 * component[MTBC].code.coding[CDC].system 1..1
 * component[MTBC].code.coding[CDC] from CDCGenotype
 * component[MTBC].code.coding[CDC].code = #MTBC
-* component[MTBC].code.coding[CDC].system = "https://tb.cdc.gov.tw/tb/CodeSystem/cdc-genotype"
+* component[MTBC].code.coding[CDC].system = "https://tbfhir.cdc.gov.tw/tb/CodeSystem/cdc-genotype"
 * component[MTBC].code.coding[CDC] ^short = "CDC內部代碼"
 * component[MTBC].code.coding[LOINCObservationCode] from LOINCObservationCode (extensible)
 * component[MTBC].code.coding[LOINCObservationCode].system = "http://loinc.org"
@@ -85,7 +85,7 @@ Description:    "此分生一線藥物報告-Observation Genotype Profile說明�
 * component[RMP].code.coding[CDC].system 1..1
 * component[RMP].code.coding[CDC] from CDCGenotype
 * component[RMP].code.coding[CDC].code = #RMP
-* component[RMP].code.coding[CDC].system = "https://tb.cdc.gov.tw/tb/CodeSystem/cdc-genotype"
+* component[RMP].code.coding[CDC].system = "https://tbfhir.cdc.gov.tw/tb/CodeSystem/cdc-genotype"
 * component[RMP].code.coding[CDC] ^short = "CDC內部代碼"
 * component[RMP].code.coding[LOINCObservationCode] from LOINCObservationCode (extensible)
 * component[RMP].code.coding[LOINCObservationCode].system = "http://loinc.org"
@@ -113,7 +113,7 @@ Description:    "此分生一線藥物報告-Observation Genotype Profile說明�
 * component[INH].code.coding[CDC].system 1..1
 * component[INH].code.coding[CDC] from CDCGenotype
 * component[INH].code.coding[CDC].code = #INH
-* component[INH].code.coding[CDC].system = "https://tb.cdc.gov.tw/tb/CodeSystem/cdc-genotype"
+* component[INH].code.coding[CDC].system = "https://tbfhir.cdc.gov.tw/tb/CodeSystem/cdc-genotype"
 * component[INH].code.coding[CDC] ^short = "CDC內部代碼"
 * component[INH].code.coding[LOINCObservationCode] from LOINCObservationCode (extensible)
 * component[INH].code.coding[LOINCObservationCode].system = "http://loinc.org"

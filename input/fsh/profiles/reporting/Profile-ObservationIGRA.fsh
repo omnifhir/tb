@@ -29,7 +29,7 @@ Description:    "此IGRA報告-Observation IGRA Profile說明本IG如何進一�
     TWLaboratoryCategory 0..1
 * code.coding[CDC].code = #igra
 * code.coding[CDC] from CDCReportType
-* code.coding[CDC].system = "https://tb.cdc.gov.tw/tb/CodeSystem/cdc-report-type"
+* code.coding[CDC].system = "https://tbfhir.cdc.gov.tw/tb/CodeSystem/cdc-report-type"
 * code.coding[CDC].system 1..1 MS
 * code.coding[CDC].code 1..1 MS
 * code.coding[CDC] ^short = "CDC內部代碼"
@@ -68,7 +68,7 @@ Description:    "此IGRA報告-Observation IGRA Profile說明本IG如何進一�
 * component[IGRA].code.coding[CDC].system 1..1
 * component[IGRA].code.coding[CDC] from CDCIGRA
 * component[IGRA].code.coding[CDC].code = #IGRA
-* component[IGRA].code.coding[CDC].system = "https://tb.cdc.gov.tw/tb/CodeSystem/cdc-igra"
+* component[IGRA].code.coding[CDC].system = "https://tbfhir.cdc.gov.tw/tb/CodeSystem/cdc-igra"
 * component[IGRA].code.coding[CDC] ^short = "CDC內部代碼"
 * component[IGRA].code.coding[LOINCObservationCode] from LOINCObservationCode (extensible)
 * component[IGRA].code.coding[LOINCObservationCode].system = "http://loinc.org"
@@ -96,7 +96,7 @@ Description:    "此IGRA報告-Observation IGRA Profile說明本IG如何進一�
 * component[QFT_NIL].code.coding[CDC].system 1..1
 * component[QFT_NIL].code.coding[CDC] from CDCIGRA
 * component[QFT_NIL].code.coding[CDC].code = #QFT_NIL
-* component[QFT_NIL].code.coding[CDC].system = "https://tb.cdc.gov.tw/tb/CodeSystem/cdc-igra"
+* component[QFT_NIL].code.coding[CDC].system = "https://tbfhir.cdc.gov.tw/tb/CodeSystem/cdc-igra"
 * component[QFT_NIL].code.coding[CDC] ^short = "CDC內部代碼"
 * component[QFT_NIL].code.coding[LOINCObservationCode] from LOINCObservationCode (extensible)
 * component[QFT_NIL].code.coding[LOINCObservationCode].system = "http://loinc.org"
@@ -123,7 +123,7 @@ Description:    "此IGRA報告-Observation IGRA Profile說明本IG如何進一�
 * component[TB_ANTIGEN].code.coding[CDC].system 1..1
 * component[TB_ANTIGEN].code.coding[CDC] from CDCIGRA
 * component[TB_ANTIGEN].code.coding[CDC].code = #TB_ANTIGEN
-* component[TB_ANTIGEN].code.coding[CDC].system = "https://tb.cdc.gov.tw/tb/CodeSystem/cdc-igra"
+* component[TB_ANTIGEN].code.coding[CDC].system = "https://tbfhir.cdc.gov.tw/tb/CodeSystem/cdc-igra"
 * component[TB_ANTIGEN].code.coding[CDC] ^short = "CDC內部代碼"
 * component[TB_ANTIGEN].code.coding[LOINCObservationCode] from LOINCObservationCode (extensible)
 * component[TB_ANTIGEN].code.coding[LOINCObservationCode].system = "http://loinc.org"
@@ -150,7 +150,7 @@ Description:    "此IGRA報告-Observation IGRA Profile說明本IG如何進一�
 * component[TB1_ANTIGEN].code.coding[CDC].system 1..1
 * component[TB1_ANTIGEN].code.coding[CDC] from CDCIGRA
 * component[TB1_ANTIGEN].code.coding[CDC].code = #TB1_ANTIGEN
-* component[TB1_ANTIGEN].code.coding[CDC].system = "https://tb.cdc.gov.tw/tb/CodeSystem/cdc-igra"
+* component[TB1_ANTIGEN].code.coding[CDC].system = "https://tbfhir.cdc.gov.tw/tb/CodeSystem/cdc-igra"
 * component[TB1_ANTIGEN].code.coding[CDC] ^short = "CDC內部代碼"
 * component[TB1_ANTIGEN].code.coding[LOINCObservationCode] from LOINCObservationCode (extensible)
 * component[TB1_ANTIGEN].code.coding[LOINCObservationCode].system = "http://loinc.org"
@@ -177,7 +177,7 @@ Description:    "此IGRA報告-Observation IGRA Profile說明本IG如何進一�
 * component[TB2_ANTIGEN].code.coding[CDC].system 1..1
 * component[TB2_ANTIGEN].code.coding[CDC] from CDCIGRA
 * component[TB2_ANTIGEN].code.coding[CDC].code = #TB2_ANTIGEN
-* component[TB2_ANTIGEN].code.coding[CDC].system = "https://tb.cdc.gov.tw/tb/CodeSystem/cdc-igra"
+* component[TB2_ANTIGEN].code.coding[CDC].system = "https://tbfhir.cdc.gov.tw/tb/CodeSystem/cdc-igra"
 * component[TB2_ANTIGEN].code.coding[CDC] ^short = "CDC內部代碼"
 * component[TB2_ANTIGEN].code.coding[LOINCObservationCode] from LOINCObservationCode (extensible)
 * component[TB2_ANTIGEN].code.coding[LOINCObservationCode].system = "http://loinc.org"
@@ -204,7 +204,7 @@ Description:    "此IGRA報告-Observation IGRA Profile說明本IG如何進一�
 * component[MITOGEN].code.coding[CDC].system 1..1
 * component[MITOGEN].code.coding[CDC] from CDCIGRA
 * component[MITOGEN].code.coding[CDC].code = #MITOGEN
-* component[MITOGEN].code.coding[CDC].system = "https://tb.cdc.gov.tw/tb/CodeSystem/cdc-igra"
+* component[MITOGEN].code.coding[CDC].system = "https://tbfhir.cdc.gov.tw/tb/CodeSystem/cdc-igra"
 * component[MITOGEN].code.coding[CDC] ^short = "CDC內部代碼"
 * component[MITOGEN].code.coding[LOINCObservationCode] from LOINCObservationCode (extensible)
 * component[MITOGEN].code.coding[LOINCObservationCode].system = "http://loinc.org"
@@ -224,7 +224,7 @@ Description:    "此IGRA報告-Observation IGRA Profile說明本IG如何進一�
 
 
 * extension contains
-    https://tb.cdc.gov.tw/tb/StructureDefinition/extension-igra-faxed named IGRAFaxed 0..1 MS
+    https://tbfhir.cdc.gov.tw/tb/StructureDefinition/extension-igra-faxed named IGRAFaxed 0..1 MS
 * extension[IGRAFaxed] ^short = "IGRA傳真。true:是 | false:否"
 
 Extension: IGRAFaxed

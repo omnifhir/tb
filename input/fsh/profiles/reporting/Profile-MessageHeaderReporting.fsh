@@ -7,7 +7,7 @@ Description:    "此檢驗通報訊息-MessageHeader TB Reporting Profile說明�
 
 * meta.lastUpdated MS
 * eventCoding.code = #reporting
-* eventCoding.system = "https://tb.cdc.gov.tw/tb/CodeSystem/cdc-message-event"
+* eventCoding.system = "https://tbfhir.cdc.gov.tw/tb/CodeSystem/cdc-message-event"
 * sender 1..1 MS
 * sender only Reference(OrganizationTB)
 * focus 1..
